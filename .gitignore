@@ -1,0 +1,9 @@
+# Dependency directories
+node_modules/
+
+# Logs
+logs
+*.log
+
+# Session data from whatsapp-web.js
+.wwebjs_auth/
